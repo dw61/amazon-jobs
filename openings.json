@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-11-27T23:27:05.409Z",
-  "fetchedAt": "2026-11-27T23:27:10.541Z",
+  "startedAt": "2026-11-28T22:08:03.380Z",
+  "fetchedAt": "2026-11-28T22:08:09.516Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1754,
+  "total": 1749,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 811
+      "count": 808
     },
     {
       "name": "Redmond",
-      "count": 244
+      "count": 243
     },
     {
       "name": "New York",
-      "count": 174
+      "count": 171
     },
     {
       "name": "Austin",
-      "count": 153
+      "count": 152
     },
     {
       "name": "Arlington",
-      "count": 147
+      "count": 146
     },
     {
       "name": "Bellevue",
@@ -40,11 +40,11 @@
     },
     {
       "name": "Santa Clara",
-      "count": 92
+      "count": 91
     },
     {
       "name": "Herndon",
-      "count": 90
+      "count": 89
     },
     {
       "name": "Sunnyvale",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Boston",
-      "count": 67
+      "count": 65
     },
     {
       "name": "Denver",
@@ -68,7 +68,7 @@
     },
     {
       "name": "East Palo Alto",
-      "count": 38
+      "count": 37
     },
     {
       "name": "San Francisco",
@@ -79,16 +79,16 @@
       "count": 19
     },
     {
-      "name": "Dallas",
-      "count": 18
-    },
-    {
       "name": "Jessup",
       "count": 18
     },
     {
       "name": "Westborough",
       "count": 18
+    },
+    {
+      "name": "Dallas",
+      "count": 17
     },
     {
       "name": "Minneapolis",
@@ -183,15 +183,15 @@
       "count": 3
     },
     {
-      "name": "Santa Monica",
-      "count": 3
-    },
-    {
       "name": "Wilmington",
       "count": 3
     },
     {
       "name": "Madison",
+      "count": 2
+    },
+    {
+      "name": "Santa Monica",
       "count": 2
     },
     {
@@ -218,11 +218,11 @@
   "cities": [
     {
       "name": "Seattle",
-      "total": 811,
+      "total": 808,
       "teams": [
         {
           "name": "aws",
-          "count": 515
+          "count": 511
         },
         {
           "name": "advertising",
@@ -250,7 +250,7 @@
         },
         {
           "name": "customer-service",
-          "count": 14
+          "count": 15
         },
         {
           "name": "studentprograms",
@@ -324,11 +324,11 @@
     },
     {
       "name": "Redmond",
-      "total": 244,
+      "total": 243,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 229
+          "count": 228
         },
         {
           "name": "studentprograms",
@@ -342,11 +342,11 @@
     },
     {
       "name": "New York",
-      "total": 174,
+      "total": 171,
       "teams": [
         {
           "name": "aws",
-          "count": 101
+          "count": 98
         },
         {
           "name": "advertising",
@@ -392,7 +392,7 @@
     },
     {
       "name": "Austin",
-      "total": 153,
+      "total": 152,
       "teams": [
         {
           "name": "annapurna",
@@ -400,7 +400,7 @@
         },
         {
           "name": "aws",
-          "count": 40
+          "count": 39
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -442,11 +442,11 @@
     },
     {
       "name": "Arlington",
-      "total": 147,
+      "total": 146,
       "teams": [
         {
           "name": "aws",
-          "count": 109
+          "count": 108
         },
         {
           "name": "amazon-security",
@@ -580,11 +580,11 @@
     },
     {
       "name": "Santa Clara",
-      "total": 92,
+      "total": 91,
       "teams": [
         {
           "name": "aws",
-          "count": 89
+          "count": 88
         },
         {
           "name": "studentprograms",
@@ -598,11 +598,11 @@
     },
     {
       "name": "Herndon",
-      "total": 90,
+      "total": 89,
       "teams": [
         {
           "name": "aws",
-          "count": 63
+          "count": 62
         },
         {
           "name": "amazon-security",
@@ -658,11 +658,11 @@
     },
     {
       "name": "Boston",
-      "total": 67,
+      "total": 65,
       "teams": [
         {
           "name": "aws",
-          "count": 54
+          "count": 52
         },
         {
           "name": "amazon-artificial-general-intelligence",
@@ -750,11 +750,11 @@
     },
     {
       "name": "East Palo Alto",
-      "total": 38,
+      "total": 37,
       "teams": [
         {
           "name": "aws",
-          "count": 36
+          "count": 35
         },
         {
           "name": "studentprograms",
@@ -811,24 +811,6 @@
       ]
     },
     {
-      "name": "Dallas",
-      "total": 18,
-      "teams": [
-        {
-          "name": "aws",
-          "count": 16
-        },
-        {
-          "name": "finance",
-          "count": 1
-        },
-        {
-          "name": "pxt",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Jessup",
       "total": 18,
       "teams": [
@@ -853,6 +835,24 @@
         {
           "name": "subsidiaries",
           "count": 18
+        }
+      ]
+    },
+    {
+      "name": "Dallas",
+      "total": 17,
+      "teams": [
+        {
+          "name": "aws",
+          "count": 15
+        },
+        {
+          "name": "finance",
+          "count": 1
+        },
+        {
+          "name": "pxt",
+          "count": 1
         }
       ]
     },
@@ -1155,20 +1155,6 @@
       ]
     },
     {
-      "name": "Santa Monica",
-      "total": 3,
-      "teams": [
-        {
-          "name": "aws",
-          "count": 2
-        },
-        {
-          "name": "advertising",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Wilmington",
       "total": 3,
       "teams": [
@@ -1185,6 +1171,20 @@
         {
           "name": "studentprograms",
           "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Santa Monica",
+      "total": 2,
+      "teams": [
+        {
+          "name": "advertising",
+          "count": 1
+        },
+        {
+          "name": "aws",
+          "count": 1
         }
       ]
     },
