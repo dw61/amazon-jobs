@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-11-28T22:08:03.380Z",
-  "fetchedAt": "2026-11-28T22:08:09.516Z",
+  "startedAt": "2026-11-29T22:09:12.464Z",
+  "fetchedAt": "2026-11-29T22:09:18.886Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1749,
+  "total": 1748,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 808
+      "count": 807
     },
     {
       "name": "Redmond",
@@ -218,7 +218,7 @@
   "cities": [
     {
       "name": "Seattle",
-      "total": 808,
+      "total": 807,
       "teams": [
         {
           "name": "aws",
@@ -250,7 +250,7 @@
         },
         {
           "name": "customer-service",
-          "count": 15
+          "count": 14
         },
         {
           "name": "studentprograms",
