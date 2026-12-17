@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-16T22:37:42.217Z",
-  "fetchedAt": "2026-12-16T22:37:47.006Z",
+  "startedAt": "2026-12-17T19:44:06.760Z",
+  "fetchedAt": "2026-12-17T19:44:12.192Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1766,
+  "total": 1778,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 801
+      "count": 807
     },
     {
       "name": "Redmond",
@@ -20,51 +20,51 @@
     },
     {
       "name": "New York",
-      "count": 160
-    },
-    {
-      "name": "Bellevue",
-      "count": 159
+      "count": 163
     },
     {
       "name": "Austin",
+      "count": 159
+    },
+    {
+      "name": "Bellevue",
       "count": 157
     },
     {
       "name": "Arlington",
-      "count": 143
+      "count": 144
     },
     {
       "name": "Cupertino",
-      "count": 113
+      "count": 114
     },
     {
       "name": "Santa Clara",
       "count": 99
     },
     {
+      "name": "Sunnyvale",
+      "count": 90
+    },
+    {
       "name": "Herndon",
       "count": 84
     },
     {
-      "name": "Sunnyvale",
-      "count": 81
-    },
-    {
       "name": "Boston",
-      "count": 70
+      "count": 69
     },
     {
       "name": "San Francisco",
-      "count": 52
+      "count": 53
     },
     {
       "name": "Denver",
-      "count": 47
+      "count": 48
     },
     {
       "name": "San Diego",
-      "count": 44
+      "count": 46
     },
     {
       "name": "East Palo Alto",
@@ -72,19 +72,19 @@
     },
     {
       "name": "North Reading",
-      "count": 32
-    },
-    {
-      "name": "Northridge",
-      "count": 21
+      "count": 31
     },
     {
       "name": "Irvine",
+      "count": 23
+    },
+    {
+      "name": "Northridge",
       "count": 20
     },
     {
       "name": "Westborough",
-      "count": 20
+      "count": 18
     },
     {
       "name": "Jessup",
@@ -100,11 +100,11 @@
     },
     {
       "name": "El Segundo",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Palo Alto",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Newark",
@@ -112,6 +112,10 @@
     },
     {
       "name": "Jersey City",
+      "count": 9
+    },
+    {
+      "name": "Tempe",
       "count": 9
     },
     {
@@ -127,10 +131,6 @@
       "count": 7
     },
     {
-      "name": "Culver City",
-      "count": 7
-    },
-    {
       "name": "Houston",
       "count": 7
     },
@@ -139,11 +139,11 @@
       "count": 7
     },
     {
-      "name": "Tempe",
-      "count": 7
+      "name": "Atlanta",
+      "count": 6
     },
     {
-      "name": "Atlanta",
+      "name": "Culver City",
       "count": 6
     },
     {
@@ -214,11 +214,11 @@
   "cities": [
     {
       "name": "Seattle",
-      "total": 801,
+      "total": 807,
       "teams": [
         {
           "name": "aws",
-          "count": 530
+          "count": 533
         },
         {
           "name": "amazon-security",
@@ -230,11 +230,11 @@
         },
         {
           "name": "advertising",
-          "count": 33
+          "count": 34
         },
         {
           "name": "annapurna",
-          "count": 33
+          "count": 31
         },
         {
           "name": "retail",
@@ -257,6 +257,10 @@
           "count": 11
         },
         {
+          "name": "alexa-and-amazon-devices",
+          "count": 10
+        },
+        {
           "name": "customer-service",
           "count": 10
         },
@@ -269,16 +273,12 @@
           "count": 10
         },
         {
-          "name": "alexa-and-amazon-devices",
-          "count": 8
-        },
-        {
           "name": "fulfillment-ops",
-          "count": 3
+          "count": 4
         },
         {
           "name": "north-america-stores",
-          "count": 3
+          "count": 4
         },
         {
           "name": "business-and-corporate-development",
@@ -319,30 +319,30 @@
           "count": 245
         },
         {
+          "name": "aws",
+          "count": 7
+        },
+        {
           "name": "studentprograms",
           "count": 7
         },
         {
-          "name": "aws",
-          "count": 6
-        },
-        {
           "name": "amazon-security",
-          "count": 2
+          "count": 1
         }
       ]
     },
     {
       "name": "New York",
-      "total": 160,
+      "total": 163,
       "teams": [
         {
           "name": "aws",
-          "count": 101
+          "count": 102
         },
         {
           "name": "advertising",
-          "count": 33
+          "count": 35
         },
         {
           "name": "subsidiaries",
@@ -353,11 +353,11 @@
           "count": 7
         },
         {
-          "name": "ecp",
-          "count": 3
+          "name": "amazon-security",
+          "count": 2
         },
         {
-          "name": "amazon-security",
+          "name": "ecp",
           "count": 2
         },
         {
@@ -369,18 +369,72 @@
           "count": 2
         },
         {
+          "name": "fulfillment-ops",
+          "count": 1
+        },
+        {
           "name": "legal",
           "count": 1
         }
       ]
     },
     {
-      "name": "Bellevue",
+      "name": "Austin",
       "total": 159,
       "teams": [
         {
+          "name": "annapurna",
+          "count": 50
+        },
+        {
           "name": "aws",
-          "count": 55
+          "count": 39
+        },
+        {
+          "name": "alexa-and-amazon-devices",
+          "count": 29
+        },
+        {
+          "name": "amazon-security",
+          "count": 16
+        },
+        {
+          "name": "studentprograms",
+          "count": 8
+        },
+        {
+          "name": "operations",
+          "count": 6
+        },
+        {
+          "name": "ecp",
+          "count": 4
+        },
+        {
+          "name": "advertising",
+          "count": 3
+        },
+        {
+          "name": "subsidiaries",
+          "count": 2
+        },
+        {
+          "name": "entertainment",
+          "count": 1
+        },
+        {
+          "name": "transportation-and-logistics",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Bellevue",
+      "total": 157,
+      "teams": [
+        {
+          "name": "aws",
+          "count": 54
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -391,7 +445,7 @@
           "count": 17
         },
         {
-          "name": "fulfillment-and-operations",
+          "name": "transportation-and-logistics",
           "count": 11
         },
         {
@@ -403,12 +457,12 @@
           "count": 7
         },
         {
-          "name": "subsidiaries",
+          "name": "fulfillment-and-operations",
           "count": 6
         },
         {
-          "name": "transportation-and-logistics",
-          "count": 6
+          "name": "subsidiaries",
+          "count": 5
         },
         {
           "name": "fulfillment-technology-and-robotics",
@@ -449,78 +503,28 @@
       ]
     },
     {
-      "name": "Austin",
-      "total": 157,
-      "teams": [
-        {
-          "name": "annapurna",
-          "count": 50
-        },
-        {
-          "name": "aws",
-          "count": 38
-        },
-        {
-          "name": "alexa-and-amazon-devices",
-          "count": 27
-        },
-        {
-          "name": "amazon-security",
-          "count": 16
-        },
-        {
-          "name": "studentprograms",
-          "count": 8
-        },
-        {
-          "name": "operations",
-          "count": 6
-        },
-        {
-          "name": "ecp",
-          "count": 4
-        },
-        {
-          "name": "advertising",
-          "count": 3
-        },
-        {
-          "name": "subsidiaries",
-          "count": 3
-        },
-        {
-          "name": "entertainment",
-          "count": 1
-        },
-        {
-          "name": "transportation-and-logistics",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Arlington",
-      "total": 143,
+      "total": 144,
       "teams": [
         {
           "name": "aws",
-          "count": 108
+          "count": 107
         },
         {
           "name": "amazon-security",
-          "count": 10
+          "count": 11
         },
         {
           "name": "studentprograms",
           "count": 7
         },
         {
-          "name": "alexa-and-amazon-devices",
-          "count": 5
+          "name": "advertising",
+          "count": 4
         },
         {
-          "name": "advertising",
-          "count": 3
+          "name": "alexa-and-amazon-devices",
+          "count": 4
         },
         {
           "name": "entertainment",
@@ -545,12 +549,16 @@
         {
           "name": "finance",
           "count": 1
+        },
+        {
+          "name": "fulfillment-ops",
+          "count": 1
         }
       ]
     },
     {
       "name": "Cupertino",
-      "total": 113,
+      "total": 114,
       "teams": [
         {
           "name": "annapurna",
@@ -558,7 +566,7 @@
         },
         {
           "name": "aws",
-          "count": 34
+          "count": 35
         },
         {
           "name": "studentprograms",
@@ -589,30 +597,12 @@
       ]
     },
     {
-      "name": "Herndon",
-      "total": 84,
-      "teams": [
-        {
-          "name": "aws",
-          "count": 61
-        },
-        {
-          "name": "amazon-security",
-          "count": 21
-        },
-        {
-          "name": "studentprograms",
-          "count": 2
-        }
-      ]
-    },
-    {
       "name": "Sunnyvale",
-      "total": 81,
+      "total": 90,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 50
+          "count": 59
         },
         {
           "name": "aws",
@@ -643,14 +633,32 @@
           "count": 1
         },
         {
-          "name": "fulfillment-and-operations",
+          "name": "transportation-and-logistics",
           "count": 1
         }
       ]
     },
     {
+      "name": "Herndon",
+      "total": 84,
+      "teams": [
+        {
+          "name": "aws",
+          "count": 59
+        },
+        {
+          "name": "amazon-security",
+          "count": 23
+        },
+        {
+          "name": "studentprograms",
+          "count": 2
+        }
+      ]
+    },
+    {
       "name": "Boston",
-      "total": 70,
+      "total": 69,
       "teams": [
         {
           "name": "aws",
@@ -675,16 +683,12 @@
         {
           "name": "amazon-security",
           "count": 1
-        },
-        {
-          "name": "no-business-category",
-          "count": 1
         }
       ]
     },
     {
       "name": "San Francisco",
-      "total": 52,
+      "total": 53,
       "teams": [
         {
           "name": "subsidiaries",
@@ -692,7 +696,7 @@
         },
         {
           "name": "aws",
-          "count": 19
+          "count": 20
         },
         {
           "name": "amazon-artificial-general-intelligence",
@@ -703,26 +707,26 @@
           "count": 1
         },
         {
-          "name": "fulfillment-and-operations",
-          "count": 1
-        },
-        {
           "name": "fulfillment-technology-and-robotics",
           "count": 1
         },
         {
           "name": "studentprograms",
           "count": 1
+        },
+        {
+          "name": "transportation-and-logistics",
+          "count": 1
         }
       ]
     },
     {
       "name": "Denver",
-      "total": 47,
+      "total": 48,
       "teams": [
         {
           "name": "aws",
-          "count": 37
+          "count": 38
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -736,11 +740,11 @@
     },
     {
       "name": "San Diego",
-      "total": 44,
+      "total": 46,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 16
+          "count": 18
         },
         {
           "name": "annapurna",
@@ -776,11 +780,11 @@
     },
     {
       "name": "North Reading",
-      "total": 32,
+      "total": 31,
       "teams": [
         {
           "name": "subsidiaries",
-          "count": 30
+          "count": 29
         },
         {
           "name": "advertising",
@@ -793,26 +797,12 @@
       ]
     },
     {
-      "name": "Northridge",
-      "total": 21,
-      "teams": [
-        {
-          "name": "alexa-and-amazon-devices",
-          "count": 18
-        },
-        {
-          "name": "studentprograms",
-          "count": 3
-        }
-      ]
-    },
-    {
       "name": "Irvine",
-      "total": 20,
+      "total": 23,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 17
+          "count": 20
         },
         {
           "name": "aws",
@@ -829,12 +819,26 @@
       ]
     },
     {
-      "name": "Westborough",
+      "name": "Northridge",
       "total": 20,
       "teams": [
         {
+          "name": "alexa-and-amazon-devices",
+          "count": 17
+        },
+        {
+          "name": "studentprograms",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Westborough",
+      "total": 18,
+      "teams": [
+        {
           "name": "subsidiaries",
-          "count": 20
+          "count": 18
         }
       ]
     },
@@ -890,17 +894,17 @@
     },
     {
       "name": "El Segundo",
-      "total": 14,
+      "total": 13,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 14
+          "count": 13
         }
       ]
     },
     {
       "name": "Palo Alto",
-      "total": 12,
+      "total": 13,
       "teams": [
         {
           "name": "retail",
@@ -908,7 +912,7 @@
         },
         {
           "name": "advertising",
-          "count": 4
+          "count": 5
         },
         {
           "name": "aws",
@@ -936,6 +940,28 @@
         },
         {
           "name": "finance",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Tempe",
+      "total": 9,
+      "teams": [
+        {
+          "name": "selling-partner-services",
+          "count": 4
+        },
+        {
+          "name": "operations",
+          "count": 3
+        },
+        {
+          "name": "international-stores",
+          "count": 1
+        },
+        {
+          "name": "seller-services",
           "count": 1
         }
       ]
@@ -971,20 +997,6 @@
       ]
     },
     {
-      "name": "Culver City",
-      "total": 7,
-      "teams": [
-        {
-          "name": "subsidiaries",
-          "count": 4
-        },
-        {
-          "name": "entertainment",
-          "count": 3
-        }
-      ]
-    },
-    {
       "name": "Houston",
       "total": 7,
       "teams": [
@@ -1005,34 +1017,26 @@
       ]
     },
     {
-      "name": "Tempe",
-      "total": 7,
-      "teams": [
-        {
-          "name": "selling-partner-services",
-          "count": 4
-        },
-        {
-          "name": "international-stores",
-          "count": 1
-        },
-        {
-          "name": "operations",
-          "count": 1
-        },
-        {
-          "name": "seller-services",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Atlanta",
       "total": 6,
       "teams": [
         {
           "name": "aws",
           "count": 6
+        }
+      ]
+    },
+    {
+      "name": "Culver City",
+      "total": 6,
+      "teams": [
+        {
+          "name": "subsidiaries",
+          "count": 4
+        },
+        {
+          "name": "entertainment",
+          "count": 2
         }
       ]
     },
