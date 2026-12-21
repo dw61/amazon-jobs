@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-20T19:19:22.507Z",
-  "fetchedAt": "2026-12-20T19:19:27.934Z",
+  "startedAt": "2026-12-21T22:38:20.325Z",
+  "fetchedAt": "2026-12-21T22:38:25.162Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1790,
+  "total": 1777,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 801
+      "count": 797
     },
     {
       "name": "Redmond",
-      "count": 264
-    },
-    {
-      "name": "Bellevue",
-      "count": 166
+      "count": 260
     },
     {
       "name": "New York",
       "count": 166
     },
     {
+      "name": "Bellevue",
+      "count": 161
+    },
+    {
       "name": "Austin",
-      "count": 158
+      "count": 157
     },
     {
       "name": "Arlington",
-      "count": 143
+      "count": 144
     },
     {
       "name": "Cupertino",
-      "count": 120
+      "count": 118
     },
     {
       "name": "Santa Clara",
@@ -44,31 +44,31 @@
     },
     {
       "name": "Sunnyvale",
-      "count": 91
+      "count": 87
     },
     {
       "name": "Herndon",
-      "count": 81
+      "count": 82
     },
     {
       "name": "Boston",
-      "count": 67
+      "count": 66
     },
     {
       "name": "San Francisco",
-      "count": 52
+      "count": 53
     },
     {
       "name": "Denver",
-      "count": 51
+      "count": 52
     },
     {
       "name": "San Diego",
-      "count": 46
+      "count": 47
     },
     {
       "name": "East Palo Alto",
-      "count": 35
+      "count": 37
     },
     {
       "name": "North Reading",
@@ -76,15 +76,15 @@
     },
     {
       "name": "Irvine",
-      "count": 24
+      "count": 25
+    },
+    {
+      "name": "Jessup",
+      "count": 19
     },
     {
       "name": "Northridge",
       "count": 19
-    },
-    {
-      "name": "Jessup",
-      "count": 18
     },
     {
       "name": "Westborough",
@@ -112,7 +112,7 @@
     },
     {
       "name": "Jersey City",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Tempe",
@@ -120,19 +120,15 @@
     },
     {
       "name": "Brooklyn",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Carle Place",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Astoria",
-      "count": 7
-    },
-    {
-      "name": "Raleigh",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Atlanta",
@@ -151,6 +147,10 @@
       "count": 6
     },
     {
+      "name": "Wilmington",
+      "count": 6
+    },
+    {
       "name": "Boulder",
       "count": 5
     },
@@ -159,7 +159,7 @@
       "count": 5
     },
     {
-      "name": "Wilmington",
+      "name": "Raleigh",
       "count": 5
     },
     {
@@ -214,23 +214,23 @@
   "cities": [
     {
       "name": "Seattle",
-      "total": 801,
+      "total": 797,
       "teams": [
         {
           "name": "aws",
           "count": 521
         },
         {
-          "name": "amazon-security",
-          "count": 45
-        },
-        {
           "name": "ecp",
           "count": 43
         },
         {
+          "name": "amazon-security",
+          "count": 42
+        },
+        {
           "name": "advertising",
-          "count": 36
+          "count": 38
         },
         {
           "name": "annapurna",
@@ -238,7 +238,7 @@
         },
         {
           "name": "retail",
-          "count": 17
+          "count": 16
         },
         {
           "name": "studentprograms",
@@ -253,10 +253,6 @@
           "count": 11
         },
         {
-          "name": "finance",
-          "count": 11
-        },
-        {
           "name": "pxt",
           "count": 11
         },
@@ -265,12 +261,16 @@
           "count": 11
         },
         {
+          "name": "finance",
+          "count": 10
+        },
+        {
           "name": "selling-partner-services",
           "count": 10
         },
         {
           "name": "alexa-and-amazon-devices",
-          "count": 9
+          "count": 8
         },
         {
           "name": "fulfillment-ops",
@@ -312,11 +312,11 @@
     },
     {
       "name": "Redmond",
-      "total": 264,
+      "total": 260,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 248
+          "count": 244
         },
         {
           "name": "aws",
@@ -333,16 +333,62 @@
       ]
     },
     {
-      "name": "Bellevue",
+      "name": "New York",
       "total": 166,
       "teams": [
         {
           "name": "aws",
-          "count": 55
+          "count": 101
+        },
+        {
+          "name": "advertising",
+          "count": 36
+        },
+        {
+          "name": "subsidiaries",
+          "count": 12
+        },
+        {
+          "name": "annapurna",
+          "count": 7
+        },
+        {
+          "name": "amazon-security",
+          "count": 2
+        },
+        {
+          "name": "ecp",
+          "count": 2
+        },
+        {
+          "name": "entertainment",
+          "count": 2
+        },
+        {
+          "name": "studentprograms",
+          "count": 2
+        },
+        {
+          "name": "fulfillment-ops",
+          "count": 1
+        },
+        {
+          "name": "legal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Bellevue",
+      "total": 161,
+      "teams": [
+        {
+          "name": "aws",
+          "count": 51
         },
         {
           "name": "alexa-and-amazon-devices",
-          "count": 37
+          "count": 36
         },
         {
           "name": "operations",
@@ -407,62 +453,16 @@
       ]
     },
     {
-      "name": "New York",
-      "total": 166,
-      "teams": [
-        {
-          "name": "aws",
-          "count": 102
-        },
-        {
-          "name": "advertising",
-          "count": 36
-        },
-        {
-          "name": "subsidiaries",
-          "count": 11
-        },
-        {
-          "name": "annapurna",
-          "count": 7
-        },
-        {
-          "name": "amazon-security",
-          "count": 2
-        },
-        {
-          "name": "ecp",
-          "count": 2
-        },
-        {
-          "name": "entertainment",
-          "count": 2
-        },
-        {
-          "name": "studentprograms",
-          "count": 2
-        },
-        {
-          "name": "fulfillment-ops",
-          "count": 1
-        },
-        {
-          "name": "legal",
-          "count": 1
-        }
-      ]
-    },
-    {
       "name": "Austin",
-      "total": 158,
+      "total": 157,
       "teams": [
         {
           "name": "annapurna",
-          "count": 51
+          "count": 52
         },
         {
           "name": "aws",
-          "count": 37
+          "count": 36
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -470,7 +470,7 @@
         },
         {
           "name": "amazon-security",
-          "count": 15
+          "count": 14
         },
         {
           "name": "studentprograms",
@@ -504,11 +504,11 @@
     },
     {
       "name": "Arlington",
-      "total": 143,
+      "total": 144,
       "teams": [
         {
           "name": "aws",
-          "count": 107
+          "count": 108
         },
         {
           "name": "amazon-security",
@@ -558,7 +558,7 @@
     },
     {
       "name": "Cupertino",
-      "total": 120,
+      "total": 118,
       "teams": [
         {
           "name": "annapurna",
@@ -566,7 +566,7 @@
         },
         {
           "name": "aws",
-          "count": 35
+          "count": 33
         },
         {
           "name": "studentprograms",
@@ -594,11 +594,11 @@
     },
     {
       "name": "Sunnyvale",
-      "total": 91,
+      "total": 87,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 61
+          "count": 58
         },
         {
           "name": "amazon-artificial-general-intelligence",
@@ -606,7 +606,7 @@
         },
         {
           "name": "aws",
-          "count": 8
+          "count": 7
         },
         {
           "name": "ecp",
@@ -636,15 +636,15 @@
     },
     {
       "name": "Herndon",
-      "total": 81,
+      "total": 82,
       "teams": [
         {
           "name": "aws",
-          "count": 57
+          "count": 59
         },
         {
           "name": "amazon-security",
-          "count": 22
+          "count": 21
         },
         {
           "name": "studentprograms",
@@ -654,11 +654,11 @@
     },
     {
       "name": "Boston",
-      "total": 67,
+      "total": 66,
       "teams": [
         {
           "name": "aws",
-          "count": 55
+          "count": 54
         },
         {
           "name": "studentprograms",
@@ -684,7 +684,7 @@
     },
     {
       "name": "San Francisco",
-      "total": 52,
+      "total": 53,
       "teams": [
         {
           "name": "subsidiaries",
@@ -692,7 +692,7 @@
         },
         {
           "name": "aws",
-          "count": 18
+          "count": 19
         },
         {
           "name": "operations",
@@ -718,11 +718,11 @@
     },
     {
       "name": "Denver",
-      "total": 51,
+      "total": 52,
       "teams": [
         {
           "name": "aws",
-          "count": 41
+          "count": 42
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -736,7 +736,7 @@
     },
     {
       "name": "San Diego",
-      "total": 46,
+      "total": 47,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
@@ -752,7 +752,7 @@
         },
         {
           "name": "amazon-security",
-          "count": 2
+          "count": 3
         },
         {
           "name": "studentprograms",
@@ -762,11 +762,11 @@
     },
     {
       "name": "East Palo Alto",
-      "total": 35,
+      "total": 37,
       "teams": [
         {
           "name": "aws",
-          "count": 32
+          "count": 34
         },
         {
           "name": "studentprograms",
@@ -794,11 +794,11 @@
     },
     {
       "name": "Irvine",
-      "total": 24,
+      "total": 25,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 20
+          "count": 21
         },
         {
           "name": "aws",
@@ -819,6 +819,24 @@
       ]
     },
     {
+      "name": "Jessup",
+      "total": 19,
+      "teams": [
+        {
+          "name": "aws",
+          "count": 15
+        },
+        {
+          "name": "studentprograms",
+          "count": 3
+        },
+        {
+          "name": "amazon-security",
+          "count": 1
+        }
+      ]
+    },
+    {
       "name": "Northridge",
       "total": 19,
       "teams": [
@@ -829,24 +847,6 @@
         {
           "name": "studentprograms",
           "count": 3
-        }
-      ]
-    },
-    {
-      "name": "Jessup",
-      "total": 18,
-      "teams": [
-        {
-          "name": "aws",
-          "count": 14
-        },
-        {
-          "name": "studentprograms",
-          "count": 3
-        },
-        {
-          "name": "amazon-security",
-          "count": 1
         }
       ]
     },
@@ -898,7 +898,11 @@
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 13
+          "count": 12
+        },
+        {
+          "name": "amazon-artificial-general-intelligence",
+          "count": 1
         }
       ]
     },
@@ -932,11 +936,11 @@
     },
     {
       "name": "Jersey City",
-      "total": 9,
+      "total": 10,
       "teams": [
         {
           "name": "aws",
-          "count": 8
+          "count": 9
         },
         {
           "name": "finance",
@@ -968,41 +972,31 @@
     },
     {
       "name": "Brooklyn",
-      "total": 8,
+      "total": 7,
       "teams": [
         {
           "name": "aws",
-          "count": 8
+          "count": 7
         }
       ]
     },
     {
       "name": "Carle Place",
-      "total": 8,
+      "total": 7,
       "teams": [
         {
           "name": "aws",
-          "count": 8
+          "count": 7
         }
       ]
     },
     {
       "name": "Astoria",
-      "total": 7,
+      "total": 6,
       "teams": [
         {
           "name": "aws",
-          "count": 7
-        }
-      ]
-    },
-    {
-      "name": "Raleigh",
-      "total": 7,
-      "teams": [
-        {
-          "name": "aws",
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -1063,6 +1057,16 @@
       ]
     },
     {
+      "name": "Wilmington",
+      "total": 6,
+      "teams": [
+        {
+          "name": "subsidiaries",
+          "count": 6
+        }
+      ]
+    },
+    {
       "name": "Boulder",
       "total": 5,
       "teams": [
@@ -1083,11 +1087,11 @@
       ]
     },
     {
-      "name": "Wilmington",
+      "name": "Raleigh",
       "total": 5,
       "teams": [
         {
-          "name": "subsidiaries",
+          "name": "aws",
           "count": 5
         }
       ]
