@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-25T20:32:34.031Z",
-  "fetchedAt": "2026-12-25T20:32:39.215Z",
+  "startedAt": "2026-12-26T19:25:04.275Z",
+  "fetchedAt": "2026-12-26T19:25:08.667Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1738,
+  "total": 1736,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 780
+      "count": 778
     },
     {
       "name": "Redmond",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Austin",
-      "count": 155
+      "count": 154
     },
     {
       "name": "Arlington",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Cupertino",
-      "count": 121
+      "count": 120
     },
     {
       "name": "Santa Clara",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Sunnyvale",
-      "count": 83
+      "count": 84
     },
     {
       "name": "Herndon",
@@ -64,7 +64,7 @@
     },
     {
       "name": "San Diego",
-      "count": 48
+      "count": 49
     },
     {
       "name": "East Palo Alto",
@@ -214,7 +214,7 @@
   "cities": [
     {
       "name": "Seattle",
-      "total": 780,
+      "total": 778,
       "teams": [
         {
           "name": "aws",
@@ -246,7 +246,7 @@
         },
         {
           "name": "pxt",
-          "count": 13
+          "count": 12
         },
         {
           "name": "entertainment",
@@ -257,12 +257,12 @@
           "count": 11
         },
         {
-          "name": "customer-service",
+          "name": "selling-partner-services",
           "count": 9
         },
         {
-          "name": "selling-partner-services",
-          "count": 9
+          "name": "customer-service",
+          "count": 8
         },
         {
           "name": "finance",
@@ -442,7 +442,7 @@
     },
     {
       "name": "Austin",
-      "total": 155,
+      "total": 154,
       "teams": [
         {
           "name": "annapurna",
@@ -450,7 +450,7 @@
         },
         {
           "name": "aws",
-          "count": 37
+          "count": 36
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -546,7 +546,7 @@
     },
     {
       "name": "Cupertino",
-      "total": 121,
+      "total": 120,
       "teams": [
         {
           "name": "annapurna",
@@ -554,7 +554,7 @@
         },
         {
           "name": "aws",
-          "count": 33
+          "count": 32
         },
         {
           "name": "studentprograms",
@@ -582,11 +582,11 @@
     },
     {
       "name": "Sunnyvale",
-      "total": 83,
+      "total": 84,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 55
+          "count": 56
         },
         {
           "name": "amazon-artificial-general-intelligence",
@@ -720,7 +720,7 @@
     },
     {
       "name": "San Diego",
-      "total": 48,
+      "total": 49,
       "teams": [
         {
           "name": "annapurna",
@@ -728,7 +728,7 @@
         },
         {
           "name": "alexa-and-amazon-devices",
-          "count": 16
+          "count": 17
         },
         {
           "name": "aws",
