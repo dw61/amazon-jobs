@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-26T19:25:04.275Z",
-  "fetchedAt": "2026-12-26T19:25:08.667Z",
+  "startedAt": "2026-12-27T19:44:02.577Z",
+  "fetchedAt": "2026-12-27T19:44:07.977Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1736,
+  "total": 1734,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 778
+      "count": 777
     },
     {
       "name": "Redmond",
-      "count": 259
+      "count": 258
     },
     {
       "name": "New York",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Austin",
-      "count": 154
+      "count": 153
     },
     {
       "name": "Arlington",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Sunnyvale",
-      "count": 84
+      "count": 83
     },
     {
       "name": "Herndon",
@@ -214,7 +214,7 @@
   "cities": [
     {
       "name": "Seattle",
-      "total": 778,
+      "total": 777,
       "teams": [
         {
           "name": "aws",
@@ -230,7 +230,7 @@
         },
         {
           "name": "advertising",
-          "count": 39
+          "count": 38
         },
         {
           "name": "annapurna",
@@ -312,11 +312,11 @@
     },
     {
       "name": "Redmond",
-      "total": 259,
+      "total": 258,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 243
+          "count": 242
         },
         {
           "name": "aws",
@@ -442,7 +442,7 @@
     },
     {
       "name": "Austin",
-      "total": 154,
+      "total": 153,
       "teams": [
         {
           "name": "annapurna",
@@ -454,7 +454,7 @@
         },
         {
           "name": "alexa-and-amazon-devices",
-          "count": 27
+          "count": 26
         },
         {
           "name": "amazon-security",
@@ -582,11 +582,11 @@
     },
     {
       "name": "Sunnyvale",
-      "total": 84,
+      "total": 83,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 56
+          "count": 55
         },
         {
           "name": "amazon-artificial-general-intelligence",
