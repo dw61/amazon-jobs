@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-30T23:07:16.013Z",
-  "fetchedAt": "2026-12-30T23:07:21.545Z",
+  "startedAt": "2026-12-31T21:23:07.464Z",
+  "fetchedAt": "2026-12-31T21:23:13.153Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1724,
+  "total": 1719,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 765
+      "count": 766
     },
     {
       "name": "Redmond",
-      "count": 259
+      "count": 258
     },
     {
       "name": "Bellevue",
-      "count": 162
+      "count": 161
     },
     {
       "name": "New York",
@@ -28,11 +28,11 @@
     },
     {
       "name": "Austin",
-      "count": 148
+      "count": 147
     },
     {
       "name": "Arlington",
-      "count": 135
+      "count": 134
     },
     {
       "name": "Cupertino",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Herndon",
-      "count": 76
+      "count": 75
     },
     {
       "name": "Boston",
@@ -60,15 +60,15 @@
     },
     {
       "name": "Denver",
-      "count": 50
-    },
-    {
-      "name": "San Diego",
       "count": 49
     },
     {
+      "name": "San Diego",
+      "count": 48
+    },
+    {
       "name": "East Palo Alto",
-      "count": 35
+      "count": 36
     },
     {
       "name": "North Reading",
@@ -84,7 +84,7 @@
     },
     {
       "name": "Jessup",
-      "count": 20
+      "count": 19
     },
     {
       "name": "Northridge",
@@ -163,12 +163,12 @@
       "count": 5
     },
     {
-      "name": "Boulder",
+      "name": "Hawthorne",
       "count": 4
     },
     {
-      "name": "Hawthorne",
-      "count": 4
+      "name": "Boulder",
+      "count": 3
     },
     {
       "name": "Detroit",
@@ -214,15 +214,15 @@
   "cities": [
     {
       "name": "Seattle",
-      "total": 765,
+      "total": 766,
       "teams": [
         {
           "name": "aws",
-          "count": 495
+          "count": 493
         },
         {
           "name": "amazon-security",
-          "count": 45
+          "count": 46
         },
         {
           "name": "ecp",
@@ -262,7 +262,7 @@
         },
         {
           "name": "alexa-and-amazon-devices",
-          "count": 7
+          "count": 8
         },
         {
           "name": "customer-service",
@@ -311,12 +311,16 @@
         {
           "name": "legal",
           "count": 1
+        },
+        {
+          "name": "no-business-category",
+          "count": 1
         }
       ]
     },
     {
       "name": "Redmond",
-      "total": 259,
+      "total": 258,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
@@ -329,16 +333,12 @@
         {
           "name": "studentprograms",
           "count": 7
-        },
-        {
-          "name": "amazon-security",
-          "count": 1
         }
       ]
     },
     {
       "name": "Bellevue",
-      "total": 162,
+      "total": 161,
       "teams": [
         {
           "name": "aws",
@@ -361,11 +361,11 @@
           "count": 9
         },
         {
-          "name": "transportation-and-logistics",
-          "count": 9
+          "name": "finance",
+          "count": 8
         },
         {
-          "name": "finance",
+          "name": "transportation-and-logistics",
           "count": 8
         },
         {
@@ -412,7 +412,7 @@
         },
         {
           "name": "advertising",
-          "count": 36
+          "count": 35
         },
         {
           "name": "subsidiaries",
@@ -441,12 +441,16 @@
         {
           "name": "legal",
           "count": 1
+        },
+        {
+          "name": "no-business-category",
+          "count": 1
         }
       ]
     },
     {
       "name": "Austin",
-      "total": 148,
+      "total": 147,
       "teams": [
         {
           "name": "annapurna",
@@ -454,7 +458,7 @@
         },
         {
           "name": "aws",
-          "count": 33
+          "count": 32
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -500,11 +504,11 @@
     },
     {
       "name": "Arlington",
-      "total": 135,
+      "total": 134,
       "teams": [
         {
           "name": "aws",
-          "count": 101
+          "count": 100
         },
         {
           "name": "amazon-security",
@@ -632,11 +636,11 @@
     },
     {
       "name": "Herndon",
-      "total": 76,
+      "total": 75,
       "teams": [
         {
           "name": "aws",
-          "count": 53
+          "count": 52
         },
         {
           "name": "amazon-security",
@@ -706,11 +710,11 @@
     },
     {
       "name": "Denver",
-      "total": 50,
+      "total": 49,
       "teams": [
         {
           "name": "aws",
-          "count": 42
+          "count": 41
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -728,7 +732,7 @@
     },
     {
       "name": "San Diego",
-      "total": 49,
+      "total": 48,
       "teams": [
         {
           "name": "annapurna",
@@ -744,7 +748,7 @@
         },
         {
           "name": "amazon-security",
-          "count": 3
+          "count": 2
         },
         {
           "name": "studentprograms",
@@ -754,11 +758,11 @@
     },
     {
       "name": "East Palo Alto",
-      "total": 35,
+      "total": 36,
       "teams": [
         {
           "name": "aws",
-          "count": 31
+          "count": 32
         },
         {
           "name": "studentprograms",
@@ -834,11 +838,11 @@
     },
     {
       "name": "Jessup",
-      "total": 20,
+      "total": 19,
       "teams": [
         {
           "name": "aws",
-          "count": 16
+          "count": 15
         },
         {
           "name": "studentprograms",
@@ -1080,7 +1084,11 @@
       "teams": [
         {
           "name": "aws",
-          "count": 5
+          "count": 4
+        },
+        {
+          "name": "no-business-category",
+          "count": 1
         }
       ]
     },
@@ -1105,22 +1113,22 @@
       ]
     },
     {
-      "name": "Boulder",
-      "total": 4,
-      "teams": [
-        {
-          "name": "advertising",
-          "count": 4
-        }
-      ]
-    },
-    {
       "name": "Hawthorne",
       "total": 4,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
           "count": 4
+        }
+      ]
+    },
+    {
+      "name": "Boulder",
+      "total": 3,
+      "teams": [
+        {
+          "name": "advertising",
+          "count": 3
         }
       ]
     },
