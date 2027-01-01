@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-31T21:23:07.464Z",
-  "fetchedAt": "2026-12-31T21:23:13.153Z",
+  "startedAt": "2027-01-01T21:41:23.502Z",
+  "fetchedAt": "2027-01-01T21:41:28.737Z",
   "source": "https://www.amazon.jobs/en/search",
   "filters": {
     "country": "USA",
     "category": "software-development",
     "schedule": "Full-Time"
   },
-  "total": 1719,
+  "total": 1716,
   "cityCounts": [
     {
       "name": "Seattle",
-      "count": 766
+      "count": 764
     },
     {
       "name": "Redmond",
-      "count": 258
+      "count": 259
     },
     {
       "name": "Bellevue",
-      "count": 161
+      "count": 162
     },
     {
       "name": "New York",
@@ -28,11 +28,11 @@
     },
     {
       "name": "Austin",
-      "count": 147
+      "count": 146
     },
     {
       "name": "Arlington",
-      "count": 134
+      "count": 135
     },
     {
       "name": "Cupertino",
@@ -48,11 +48,11 @@
     },
     {
       "name": "Herndon",
-      "count": 75
+      "count": 74
     },
     {
       "name": "Boston",
-      "count": 63
+      "count": 64
     },
     {
       "name": "San Francisco",
@@ -68,7 +68,7 @@
     },
     {
       "name": "East Palo Alto",
-      "count": 36
+      "count": 37
     },
     {
       "name": "North Reading",
@@ -96,7 +96,7 @@
     },
     {
       "name": "Minneapolis",
-      "count": 16
+      "count": 15
     },
     {
       "name": "El Segundo",
@@ -116,7 +116,7 @@
     },
     {
       "name": "Jersey City",
-      "count": 10
+      "count": 9
     },
     {
       "name": "Brooklyn",
@@ -127,15 +127,15 @@
       "count": 7
     },
     {
-      "name": "Houston",
-      "count": 7
-    },
-    {
       "name": "Astoria",
       "count": 6
     },
     {
       "name": "Culver City",
+      "count": 6
+    },
+    {
+      "name": "Houston",
       "count": 6
     },
     {
@@ -159,11 +159,11 @@
       "count": 5
     },
     {
-      "name": "Wilmington",
-      "count": 5
+      "name": "Hawthorne",
+      "count": 4
     },
     {
-      "name": "Hawthorne",
+      "name": "Wilmington",
       "count": 4
     },
     {
@@ -205,16 +205,12 @@
     {
       "name": "Plymouth",
       "count": 1
-    },
-    {
-      "name": "Santa Barbara",
-      "count": 1
     }
   ],
   "cities": [
     {
       "name": "Seattle",
-      "total": 766,
+      "total": 764,
       "teams": [
         {
           "name": "aws",
@@ -222,7 +218,7 @@
         },
         {
           "name": "amazon-security",
-          "count": 46
+          "count": 45
         },
         {
           "name": "ecp",
@@ -265,12 +261,12 @@
           "count": 8
         },
         {
-          "name": "customer-service",
+          "name": "selling-partner-services",
           "count": 7
         },
         {
-          "name": "selling-partner-services",
-          "count": 7
+          "name": "customer-service",
+          "count": 6
         },
         {
           "name": "fulfillment-ops",
@@ -320,11 +316,11 @@
     },
     {
       "name": "Redmond",
-      "total": 258,
+      "total": 259,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
-          "count": 243
+          "count": 245
         },
         {
           "name": "aws",
@@ -332,13 +328,13 @@
         },
         {
           "name": "studentprograms",
-          "count": 7
+          "count": 6
         }
       ]
     },
     {
       "name": "Bellevue",
-      "total": 161,
+      "total": 162,
       "teams": [
         {
           "name": "aws",
@@ -361,16 +357,16 @@
           "count": 9
         },
         {
+          "name": "amazon-artificial-general-intelligence",
+          "count": 8
+        },
+        {
           "name": "finance",
           "count": 8
         },
         {
           "name": "transportation-and-logistics",
           "count": 8
-        },
-        {
-          "name": "amazon-artificial-general-intelligence",
-          "count": 7
         },
         {
           "name": "fulfillment-and-operations",
@@ -450,7 +446,7 @@
     },
     {
       "name": "Austin",
-      "total": 147,
+      "total": 146,
       "teams": [
         {
           "name": "annapurna",
@@ -458,7 +454,7 @@
         },
         {
           "name": "aws",
-          "count": 32
+          "count": 31
         },
         {
           "name": "alexa-and-amazon-devices",
@@ -504,11 +500,11 @@
     },
     {
       "name": "Arlington",
-      "total": 134,
+      "total": 135,
       "teams": [
         {
           "name": "aws",
-          "count": 100
+          "count": 101
         },
         {
           "name": "amazon-security",
@@ -636,7 +632,7 @@
     },
     {
       "name": "Herndon",
-      "total": 75,
+      "total": 74,
       "teams": [
         {
           "name": "aws",
@@ -644,7 +640,7 @@
         },
         {
           "name": "amazon-security",
-          "count": 21
+          "count": 20
         },
         {
           "name": "studentprograms",
@@ -654,11 +650,11 @@
     },
     {
       "name": "Boston",
-      "total": 63,
+      "total": 64,
       "teams": [
         {
           "name": "aws",
-          "count": 49
+          "count": 50
         },
         {
           "name": "studentprograms",
@@ -758,11 +754,11 @@
     },
     {
       "name": "East Palo Alto",
-      "total": 36,
+      "total": 37,
       "teams": [
         {
           "name": "aws",
-          "count": 32
+          "count": 33
         },
         {
           "name": "studentprograms",
@@ -884,11 +880,11 @@
     },
     {
       "name": "Minneapolis",
-      "total": 16,
+      "total": 15,
       "teams": [
         {
           "name": "aws",
-          "count": 11
+          "count": 10
         },
         {
           "name": "operations",
@@ -970,11 +966,11 @@
     },
     {
       "name": "Jersey City",
-      "total": 10,
+      "total": 9,
       "teams": [
         {
           "name": "aws",
-          "count": 9
+          "count": 8
         },
         {
           "name": "finance",
@@ -994,16 +990,6 @@
     },
     {
       "name": "Carle Place",
-      "total": 7,
-      "teams": [
-        {
-          "name": "aws",
-          "count": 7
-        }
-      ]
-    },
-    {
-      "name": "Houston",
       "total": 7,
       "teams": [
         {
@@ -1033,6 +1019,16 @@
         {
           "name": "entertainment",
           "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Houston",
+      "total": 6,
+      "teams": [
+        {
+          "name": "aws",
+          "count": 6
         }
       ]
     },
@@ -1103,21 +1099,21 @@
       ]
     },
     {
-      "name": "Wilmington",
-      "total": 5,
-      "teams": [
-        {
-          "name": "subsidiaries",
-          "count": 5
-        }
-      ]
-    },
-    {
       "name": "Hawthorne",
       "total": 4,
       "teams": [
         {
           "name": "alexa-and-amazon-devices",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "Wilmington",
+      "total": 4,
+      "teams": [
+        {
+          "name": "subsidiaries",
           "count": 4
         }
       ]
@@ -1230,16 +1226,6 @@
       "teams": [
         {
           "name": "operations",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "name": "Santa Barbara",
-      "total": 1,
-      "teams": [
-        {
-          "name": "amazon-artificial-general-intelligence",
           "count": 1
         }
       ]
